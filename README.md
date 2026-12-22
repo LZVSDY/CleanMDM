@@ -5,7 +5,7 @@
 <h2>Clean Motion Diffusion Model for Multimodal Motion Cleanup</h2>
 
 <p>
-  Zhe Li<sup>1,*</sup> &nbsp;&nbsp;
+  <a href="https://github.com/LZVSDY">Zhe Li</a><sup>1,*</sup> &nbsp;&nbsp;
   Shicheng Wang<sup>2,*</sup> &nbsp;&nbsp;
   Bowen Cai<sup>3</sup> &nbsp;&nbsp;
   Huan Fu<sup>3,†</sup>
@@ -16,9 +16,10 @@
   <sub><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author</sub>
 </p>
 
+[![Home Page](https://img.shields.io/badge/Home_Page-1769AA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LZVSDY/CleanMDM-Page)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.05411-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.05411)
 [![Demo video](https://img.shields.io/badge/Demo_video-5m_14s-087E82?style=for-the-badge)](assets/demo.mp4)
-[![Model architecture](https://img.shields.io/badge/Architecture-25445C?style=for-the-badge&logo=pytorch&logoColor=white)](assets/method.png)
+[![Model architecture](https://img.shields.io/badge/Architecture-25445C?style=for-the-badge&logo=pytorch&logoColor=white)](#method)
 
 **Clean up a noisy motion clip, fill a gap, or direct a movement with keyframes and text.**
 
@@ -56,6 +57,14 @@ CleanMDM uses the reliable parts of a 3D motion clip to guide the repair. Mark a
 <p align="center">
   <img src="assets/teaser.png" width="92%" alt="A motion sequence with a missing interval, the sketch and 3D poses used as guidance, and the completed sequence." /><br />
   <sub>Top to bottom · Original draft, optional guidance, and the repaired motion.</sub>
+</p>
+
+## Method
+
+A [flow-matching Transformer](https://arxiv.org/pdf/2610.05411) reconstructs the motion in latent space. During training, a discriminator scores whole sequences to help reduce jitter and foot skating.
+
+<p align="center">
+  <a href="assets/method.png"><img src="assets/method.png" width="100%" alt="CleanMDM combines motion and text conditions in a Transformer. A latent discriminator guides training, and optional contact projection refines the output." /></a>
 </p>
 
 ## Installation
@@ -112,6 +121,13 @@ We report three metrics from [Table 1 of the paper](https://arxiv.org/pdf/2610.0
 | Inbetweening | 42.84 | 29.28 | 0.11 |
 | Multimodal cleanup | 21.95 | 15.73 | 0.11 |
 
+### Visual comparisons
+
+<p align="center">
+  <a href="assets/comparison.png"><img src="assets/comparison.png" width="100%" alt="CleanMDM compared with GenMo on a side kick, StableMotion on a high step, and CondMDI on a transition to crawling." /></a><br />
+  <sub>Each example shows the reference, input, baseline and CleanMDM output from top to bottom. Click the figure to enlarge it.</sub>
+</p>
+
 ## Cite CleanMDM
 
 ```bibtex
@@ -130,4 +146,6 @@ We report three metrics from [Table 1 of the paper](https://arxiv.org/pdf/2610.0
 
 We thank the authors of [Absolute Coordinates Make Motion Generation Easy](https://arxiv.org/abs/2505.19377) for the motion representation and the teams behind [CLIP](https://github.com/openai/CLIP), [SMPL](https://smpl.is.tue.mpg.de/), [PyTorch3D](https://github.com/facebookresearch/pytorch3d), and [torchdiffeq](https://github.com/rtqichen/torchdiffeq).
 
-[Paper PDF](https://arxiv.org/pdf/2610.05411) · [Visual comparisons](assets/comparison.png) · [Questions and issues](https://github.com/LZVSDY/CleanMDM/issues)
+## Contact
+
+If you have questions or feedback, feel free to [open an issue](https://github.com/LZVSDY/CleanMDM/issues) or reach out to [Zhe Li](https://github.com/LZVSDY) at [o3fylz@gmail.com](mailto:o3fylz@gmail.com).
