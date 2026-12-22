@@ -16,7 +16,7 @@
   <sub><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Corresponding author</sub>
 </p>
 
-[![Home Page](https://img.shields.io/badge/Home_Page-1769AA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LZVSDY/CleanMDM-Page)
+[![Home Page](https://img.shields.io/badge/Home_Page-1769AA?style=for-the-badge&logo=github&logoColor=white)](https://lzvsdy.github.io/CleanMDM-Page/)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.05411-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.05411)
 [![Demo video](https://img.shields.io/badge/Demo_video-5m_14s-087E82?style=for-the-badge)](assets/demo.mp4)
 [![Model architecture](https://img.shields.io/badge/Architecture-25445C?style=for-the-badge&logo=pytorch&logoColor=white)](#method)
