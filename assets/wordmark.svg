@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 626 112" width="626" height="112" role="img" aria-labelledby="title">
+  <title id="title">CleanMDM</title>
+  <style>
+    .ink { stroke: #18334b }
+    .accent { stroke: #087e82 }
+    .head { fill: #087e82 }
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #e8f0f7 }
+      .accent { stroke: #55d5cc }
+      .head { fill: #55d5cc }
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="8">
+      <path d="M21 84 42 62 70 58" stroke="#e2a260" opacity=".6"/>
+      <path d="M11 58 42 50 70 58" stroke="#68acc0" opacity=".8"/>
+      <path d="M59 99 68 77 70 58 42 41 18 22" class="ink" stroke-width="10"/>
+      <path d="M70 58 88 36 70 31 57 14M88 36 95 52 113 43" class="accent"/>
+    </g>
+    <circle cx="100" cy="20" r="10" class="head"/>
+    <circle cx="70" cy="58" r="4" fill="#e2a260"/>
+    <g stroke-width="12">
+      <path class="ink" d="M190 34a31 31 0 1 0 0 45M210 23v65M271 67h-43a21.5 22 0 1 1 43 0M228 67c0 22 23 29 38 17M332 46v42M332 67a21 22 0 1 1-42 0 21 22 0 1 1 42 0M353 46v42M353 66c0-26 38-30 38-3v25"/>
+      <path class="accent" d="M415 88V26l26 42 26-42v62M491 26v62h16a31 31 0 0 0 0-62ZM560 88V26l26 42 26-42v62"/>
+    </g>
+  </g>
+</svg>

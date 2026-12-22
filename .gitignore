@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data, body models, weights, and training runs
+/data/
+/datasets/
+/body_models/
+/outputs/
+/checkpoints/
+/runs/
+*.pt
+*.pth
+*.tar
+*.npy
+*.npz
+*.pkl
+.env
+.DS_Store

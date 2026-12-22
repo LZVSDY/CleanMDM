@@ -1,0 +1,11 @@
+torch
+numpy
+scipy
+tqdm
+tensorboard
+torchdiffeq
+ftfy
+regex
+git+https://github.com/openai/CLIP.git
+smplx
+pytorch3d
